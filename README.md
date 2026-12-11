@@ -87,3 +87,20 @@ tests/               pytest tests
 Salaries are rough Indian ranges in lakh per annum (LPA) for planning only.
 Course entries name a free platform and a topic to search there. Students
 should confirm details with teachers, counsellors and official exam websites.
+
+
+## Offline evaluation (Dec 2026)
+
+`python experiments/evaluate.py` (synthetic student profiles only; no real student data). Results in `experiments/results.json`.
+
+| Method | Correct career ranked 1st (no / medium / high noise) |
+|---|---|
+| This engine | 100% / 92% / 73% |
+| Skills + subjects only | 98% / 77% / 53% |
+| Interest code only | 70% / 53% / 37% |
+| Random | 3% |
+
+Changing one quiz answer by one step left the top-5 list identical for 67% of 2,000 random students
+(mean overlap 0.88). Across 10,000 random students every career appeared in someone's top 5, but
+general careers open to every stream (teacher, defence, police, bank officer) appeared about five times as often
+as engineering careers that need PCM (Gini 0.27). This is a self-consistency check, not proof that the advice suits real students.

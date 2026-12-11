@@ -1,0 +1,185 @@
+{
+ "E1_self_retrieval": {
+  "engine": {
+   "0": {
+    "hit@1": 1.0,
+    "hit@5": 1.0,
+    "mrr": 1.0
+   },
+   "1": {
+    "hit@1": 0.967,
+    "hit@5": 1.0,
+    "mrr": 0.9820833333333335
+   },
+   "2": {
+    "hit@1": 0.92,
+    "hit@5": 0.998,
+    "mrr": 0.9569777777777779
+   },
+   "3": {
+    "hit@1": 0.728,
+    "hit@5": 0.973,
+    "mrr": 0.8344009379509386
+   }
+  },
+  "interest_only": {
+   "0": {
+    "hit@1": 0.7,
+    "hit@5": 1.0,
+    "mrr": 0.8237500000000003
+   },
+   "1": {
+    "hit@1": 0.655,
+    "hit@5": 0.98,
+    "mrr": 0.7913321428571434
+   },
+   "2": {
+    "hit@1": 0.53,
+    "hit@5": 0.963,
+    "mrr": 0.7036028138528142
+   },
+   "3": {
+    "hit@1": 0.373,
+    "hit@5": 0.883,
+    "mrr": 0.5777246276384439
+   }
+  },
+  "skills_subjects_only": {
+   "0": {
+    "hit@1": 0.975,
+    "hit@5": 1.0,
+    "mrr": 0.9875
+   },
+   "1": {
+    "hit@1": 0.92,
+    "hit@5": 0.998,
+    "mrr": 0.9561023809523811
+   },
+   "2": {
+    "hit@1": 0.77,
+    "hit@5": 0.979,
+    "mrr": 0.8630409663865553
+   },
+   "3": {
+    "hit@1": 0.533,
+    "hit@5": 0.868,
+    "mrr": 0.6786728517947486
+   }
+  },
+  "random": {
+   "0": {
+    "hit@1": 0.028,
+    "hit@5": 0.117,
+    "mrr": 0.10872292872402031
+   },
+   "1": {
+    "hit@1": 0.027,
+    "hit@5": 0.129,
+    "mrr": 0.11030311049033402
+   },
+   "2": {
+    "hit@1": 0.025,
+    "hit@5": 0.126,
+    "mrr": 0.10411504029558198
+   },
+   "3": {
+    "hit@1": 0.023,
+    "hit@5": 0.125,
+    "mrr": 0.10511643559504001
+   }
+  }
+ },
+ "E1_confusions_noise0": [],
+ "E2_stability": {
+  "profiles": 2000,
+  "mean_top5_jaccard": 0.8838511904761903,
+  "identical_top5": 0.672,
+  "same_top1": 0.9055
+ },
+ "E3_coverage": {
+  "students": 10000,
+  "careers": 40,
+  "never_in_top5": [],
+  "gini": 0.274293,
+  "top5_share_of_most_common_5": 0.21376,
+  "counts": {
+   "Software Developer": 495,
+   "Data Scientist": 1088,
+   "AI / ML Engineer": 527,
+   "Cyber Security Analyst": 498,
+   "Cloud / DevOps Engineer": 537,
+   "UI / UX Designer": 1536,
+   "Civil Engineer": 595,
+   "Mechanical Engineer": 418,
+   "Electrical Engineer": 454,
+   "Electronics / VLSI Engineer": 479,
+   "Doctor (MBBS)": 696,
+   "Nurse": 736,
+   "Pharmacist": 858,
+   "Physiotherapist": 685,
+   "Psychologist / Counsellor": 1832,
+   "Dentist (BDS)": 663,
+   "Chartered Accountant (CA)": 1524,
+   "Financial Analyst / Investment Banker": 962,
+   "Company Secretary (CS)": 1150,
+   "Bank Officer (PO)": 2030,
+   "Digital Marketer": 1861,
+   "Entrepreneur / Startup Founder": 1823,
+   "HR Manager": 1866,
+   "Business Analyst": 1054,
+   "Journalist / News Reporter": 1760,
+   "Graphic Designer": 1701,
+   "Fashion Designer": 1749,
+   "Content Writer / Author": 1824,
+   "Film / Video Editor and Creator": 1843,
+   "Architect": 624,
+   "Civil Services (IAS / IPS)": 1997,
+   "Lawyer": 1646,
+   "Defence Officer (Army / Navy / Air Force)": 2175,
+   "Police / SSC Government Officer": 2095,
+   "Teacher / Professor": 2391,
+   "Research Scientist": 1131,
+   "Biotechnologist": 892,
+   "Environmental Scientist": 1543,
+   "Hotel Management / Chef": 1739,
+   "Commercial Pilot": 523
+  },
+  "ineligible_share_of_top5": 0.0228,
+  "by_category": {
+   "Engineering and Technology": 10,
+   "Medical and Health": 6,
+   "Commerce, Finance and Business": 8,
+   "Arts, Design and Media": 6,
+   "Government, Law and Defence": 5,
+   "Science and Research": 3,
+   "Other Professional Careers": 2
+  }
+ },
+ "E4_weight_sensitivity": {
+  "0.3": {
+   "hit@1": 0.91,
+   "hit@5": 0.9983333333333333,
+   "mrr": 0.9495436507936507
+  },
+  "0.4": {
+   "hit@1": 0.9133333333333333,
+   "hit@5": 0.9983333333333333,
+   "mrr": 0.9533333333333334
+  },
+  "0.5": {
+   "hit@1": 0.925,
+   "hit@5": 0.9983333333333333,
+   "mrr": 0.9576111111111112
+  },
+  "0.6": {
+   "hit@1": 0.9283333333333333,
+   "hit@5": 0.9983333333333333,
+   "mrr": 0.9602777777777777
+  },
+  "0.7": {
+   "hit@1": 0.9066666666666666,
+   "hit@5": 0.9983333333333333,
+   "mrr": 0.9492685185185186
+  }
+ }
+}
